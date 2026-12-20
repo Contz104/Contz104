@@ -2,13 +2,9 @@
 <!-- ANIMUS // SUBJECT 104 // CONTZ104 — STARLESS STUDIO                     -->
 <!-- ════════════════════════════════════════════════════════════════════════ -->
 
-```text
-> BOOTING ANIMUS KERNEL .............. [ OK ]
-> LOCATING GENETIC MEMORY ............ [ SUBJECT 104 ]
-> VERIFYING CLEARANCE ................ [ CONTZ104 // INDEPENDENT ]
-> LOADING AFFILIATION ................ [ STARLESS STUDIO ]
-> ANIMUS DATABASE INITIALIZED ........ [ SYNCHRONIZATION: ONLINE ]
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=D4AF37&center=true&vCenter=true&width=780&height=36&lines=%3E+BOOTING+ANIMUS+KERNEL+..............+%5B+OK+%5D;%3E+LOCATING+GENETIC+MEMORY+............+%5B+SUBJECT+104+%5D;%3E+VERIFYING+CLEARANCE+................+%5B+CONTZ104+%2F%2F+INDEPENDENT+%5D;%3E+LOADING+AFFILIATION+................+%5B+STARLESS+STUDIO+%5D;%3E+ANIMUS+DATABASE+INITIALIZED+........+%5B+SYNCHRONIZATION%3A+ONLINE+%5D" alt="Animus Boot Sequence" />
+</p>
 
 <p align="center">
   <sub><code>SECTOR 01</code> · Game Development &nbsp;|&nbsp; <code>SECTOR 02</code> · Software Development &nbsp;|&nbsp; <code>SECTOR 03</code> · Web Development &nbsp;|&nbsp; <code>SECTOR 04</code> · Technology</sub>
