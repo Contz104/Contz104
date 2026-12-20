@@ -103,8 +103,8 @@ DIRECTIVE       : "Exploring Technology, Creating Possibilities."
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417&hide_border=false" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&bg_color=070709&title_color=D4AF37&text_color=E8E8E8&border_color=2A2417&hide_border=false" height="165" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417&hide_border=false&cache_seconds=1800&v=2" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&langs_count=6&bg_color=070709&title_color=D4AF37&text_color=E8E8E8&border_color=2A2417&hide_border=false&cache_seconds=1800&v=2" height="165" alt="Most Used Languages" />
 </p>
 
 <p align="center">
