@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0C,50:5C1010,100:0A0A0C&height=200&section=header&text=CONTZ104&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=STARLESS%20STUDIO%20%2F%2F%20SOFTWARE%20%26%20GAME%20DEVELOPMENT&descSize=13&descColor=D4D4D8&descAlignY=62" alt="Contz104 Header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0C,50:5C1010,100:0A0A0C&height=200&section=header&text=CONTZ104&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=STARLESS%20STUDIO%20-%20SOFTWARE%20AND%20GAME%20DEVELOPMENT&descSize=13&descAlignY=62" alt="Contz104 Header" width="100%" />
 </p>
 
 <p align="center">
