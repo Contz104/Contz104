@@ -1,115 +1,105 @@
+<!-- ANIMUS HEADER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08070D,55:3B0A0A,100:C5A45E&height=210&section=header&text=CONTZ104&fontSize=68&fontColor=C5A45E&animation=fadeIn&fontAlignY=38&desc=STARLESS%20STUDIO%20%7C%7C%20ANIMUS%20TERMINAL&descAlignY=60&descSize=16&descColor=E6EDF3" alt="Animus Header" width="100%" />
+</p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:30240D,100:080808&height=200&section=header&text=CONTZ104&fontSize=52&fontColor=D4AF37&fontAlignY=38&desc=INDEPENDENT%20DEVELOPER%20%7C%20STARLESS%20STUDIO&descSize=14&descColor=AAAAAA&descAlignY=60" width="100%"/>
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=500&lines=Software+Developer;Indie+Game+Developer;Building+Worlds+Through+Code;Exploring+Technology%2C+Creating+Possibilities."/>
-</div>
-
----
-
-## About Me
-
-Hi, I'm **Contz**, a software development student and independent game developer behind **Starless Studio**.
-
-I'm interested in software engineering, game development, and building interactive digital experiences. I enjoy experimenting with different technologies and turning ideas into functional projects.
-
-- 🎮 Interested in game development and interactive storytelling.
-- 💻 Exploring software and web development.
-- 🌌 Building projects under Starless Studio.
-- 🛠️ Learning through experimentation and hands-on development.
-
-> Exploring Technology, Creating Possibilities.
-
----
-
-## Featured Projects
-
-A selection of projects I've been working on.
-
-| Project | Description | Platform |
-|:--|:--|:--|
-| **LIFE PULL** | A mobile game project. | Android |
-| **THE LAST SEMESTER** | A story-driven university visual novel. | PC / Android |
-| **TEN HEARTS** | A university life and relationship simulation visual novel. | PC / Android |
-| **ECLIPSE** | A dark fantasy text RPG. | PC |
-| **IMPERIUM: FALLEN DOMINION** | A tactical RPG set in a dark military fantasy world. | PC |
-| **RELIC & RUIN** | An adventure RPG featuring exploration and combat. | Android |
-| **MAIN ASKAR ONLINE** | An online browser-based game project. | Web |
-
-### Web Projects
-
-| Project | Description |
-|:--|:--|
-| **CONTZ PORTFOLIO** | Personal developer portfolio. |
-| **FITNESS TRACKER** | A personal fitness and progress tracking application. |
-| **ANIMUS** | An Assassin's Creed-inspired digital ecosystem. |
-
----
-
-## Contribution Activity
-
-<div align="center">
-  <img src="./assets/animus-the-hidden-path.svg" width="100%" alt="ANIMUS: The Hidden Path"/>
-  <p><sub>CONTRIBUTION SNAKE // HIDDEN BLADE // ASSASSIN INSIGNIA</sub></p>
-</div>
-
----
-
-## Tech Stack
-
-**Languages & Web Technologies**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp&theme=dark"/>
-</div>
-
-**Tools & Platforms**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=godot,firebase,github,git,vscode&theme=dark"/>
-</div>
-
----
-
-## GitHub Statistics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&hide_border=true&bg_color=080808&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&include_all_commits=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&hide_border=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Contz104&hide_border=true&background=080808&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="70%"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Contz104&bg_color=080808&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-</div>
-
----
-
-## Connect With Me
-
-<div align="center">
+<!-- ANIMUS BOOT SEQUENCE -->
+<p align="center">
   <a href="https://github.com/Contz104">
-    <img src="https://img.shields.io/badge/GitHub-080808?style=for-the-badge&logo=github&logoColor=D4AF37"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=20&duration=3000&pause=1000&color=C5A45E&center=true&vCenter=true&width=650&lines=INITIALIZING+ANIMUS+OS+v4.2...;SYNCHRONIZING+SUBJECT%3A+CONTZ104;INDIE+GAME+DEV+%26+2D+WORLD+BUILDER;NOTHING+IS+TRUE.+EVERYTHING+IS+PERMITTED." alt="Animus Typing SVG" />
   </a>
-  <a href="https://www.linkedin.com/in/dzul-adha-b86700331/">
-    <img src="https://img.shields.io/badge/LinkedIn-080808?style=for-the-badge&logo=linkedin&logoColor=D4AF37"/>
-  </a>
-  <a href="https://contz1004.itch.io/">
-    <img src="https://img.shields.io/badge/itch.io-080808?style=for-the-badge&logo=itch.io&logoColor=D4AF37"/>
-  </a>
-</div>
+</p>
+
+<p align="center">
+  <em>"We work in the dark to serve the light."</em>
+</p>
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=D4AF37&height=2&section=header" width="60%"/>
+### 🦅 SUBJECT DOSSIER
 
-  <sub>Designed with a touch of the Animus. Built by Contz.</sub>
+```yaml
+Subject_ID    : Contz104
+Affiliation   : STARLESS STUDIO
+Class         : Indie Game Developer // Database & CS Student
+Base_Location : Melaka, Malaysia
+Current_Sync  : Building 2D games, pixel art, & dark fantasy worlds
+Status        : [ ONLINE // SYNCHRONIZING ]
+```
 
-  <br/>
+---
 
-  <sub>© STARLESS STUDIO</sub>
-</div>
+### 🗡️ MEMORY SEQUENCES (PROJECTS)
+
+| Sequence | Project | Genre / Focus | Sync Status |
+| :--- | :--- | :--- | :--- |
+| **SEQ 01** | **ECLIPSE** | Dark Fantasy Text-Based RPG set in a ruined kingdom | `In Progress` |
+| **SEQ 02** | **Main Askar** | 16-bit SNES Arcade Pixel Art inspired by Malaysian childhood games | `In Progress` |
+| **SEQ 03** | **Universiti Seri Angkasa** | Malaysian-themed 2D Anime Visual Novel | `In Progress` |
+| **SEQ 04** | **STARLESS STUDIO** | Indie Studio Hub, Pixel Art Assets & Branding | `Active` |
+
+---
+
+### ⚔️ HIDDEN BLADES & ARSENAL
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-08070D?style=for-the-badge&logo=csharp&logoColor=C5A45E" alt="C#" />
+  <img src="https://img.shields.io/badge/C++-08070D?style=for-the-badge&logo=cplusplus&logoColor=C5A45E" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-08070D?style=for-the-badge&logo=python&logoColor=C5A45E" alt="Python" />
+  <img src="https://img.shields.io/badge/Oracle_SQL-08070D?style=for-the-badge&logo=oracle&logoColor=B91C1C" alt="Oracle SQL" />
+  <img src="https://img.shields.io/badge/Git-08070D?style=for-the-badge&logo=git&logoColor=B91C1C" alt="Git" />
+  <img src="https://img.shields.io/badge/Godot-08070D?style=for-the-badge&logo=godotengine&logoColor=C5A45E" alt="Godot" />
+  <img src="https://img.shields.io/badge/Unity-08070D?style=for-the-badge&logo=unity&logoColor=E6EDF3" alt="Unity" />
+  <img src="https://img.shields.io/badge/Aseprite-08070D?style=for-the-badge&logo=aseprite&logoColor=C5A45E" alt="Aseprite" />
+</p>
+
+---
+
+### 🩸 SYNCHRONIZATION TELEMETRY
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&bg_color=08070D&title_color=C5A45E&icon_color=B91C1C&text_color=E6EDF3&border_color=C5A45E" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&bg_color=08070D&title_color=C5A45E&text_color=E6EDF3&border_color=C5A45E" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Contz104&background=08070D&ring=B91C1C&fire=C5A45E&currStreakLabel=C5A45E&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=C5A45E" alt="GitHub Streak" />
+</p>
+
+---
+
+### 📈 ANIMUS SYNCHRONIZATION WAVEFORM
+
+<p align="center">
+  <a href="https://github.com/Contz104">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Contz104&bg_color=08070D&color=C5A45E&line=B91C1C&point=C5A45E&area=true&area_color=3B0A0A&hide_border=false&custom_title=ANIMUS%20SYNCHRONIZATION%20WAVEFORM" alt="Animus Activity Graph" width="100%" />
+  </a>
+</p>
+
+---
+
+### 🏆 BROTHERHOOD TROPHIES (ACHIEVEMENTS)
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=Contz104&theme=gruvbox&no-bg=true&no-frame=false&margin-w=12&margin-h=12&column=6" alt="GitHub Trophies" />
+  </a>
+</p>
+
+---
+
+### 📡 BROTHERHOOD COMMS
+
+<p align="center">
+  <a href="https://itch.io" target="_blank">
+    <img src="https://img.shields.io/badge/Itch.io-STARLESS_STUDIO-08070D?style=for-the-badge&logo=itchdotio&logoColor=B91C1C" alt="Itch.io" />
+  </a>
+  <a href="https://github.com/Contz104" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Contz104-08070D?style=for-the-badge&logo=github&logoColor=C5A45E" alt="GitHub" />
+  </a>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C5A45E,45:3B0A0A,100:08070D&height=100&section=footer&text=Requiescat%20in%20Pace%2C%20Bugs.&fontSize=18&fontColor=C5A45E&fontAlignY=70" alt="Footer" width="100%" />
+</p>
