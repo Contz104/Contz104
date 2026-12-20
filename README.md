@@ -1,181 +1,106 @@
-# 🦅 CONTZ104
 
-### ASSASSIN DATABASE // SUBJECT 104
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:30240D,100:080808&height=200&section=header&text=CONTZ104&fontSize=52&fontColor=D4AF37&fontAlignY=38&desc=INDEPENDENT%20DEVELOPER%20%7C%20STARLESS%20STUDIO&descSize=14&descColor=AAAAAA&descAlignY=60" width="100%"/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:493711,100:080808&height=220&section=header&text=THE%20ASSASSIN&fontSize=48&fontColor=D4AF37&fontAlignY=38&desc=STARLESS%20STUDIO%20%7C%20ANIMUS%20DATABASE&descSize=14&descColor=FFFFFF&descAlignY=60&animation=fadeIn" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=18&duration=3000&pause=1200&color=D4AF37&center=true&vCenter=true&width=600&lines=WE+WORK+IN+THE+DARK.;TO+SERVE+THE+LIGHT.;WELCOME+TO+THE+BROTHERHOOD.;SUBJECT+104+SYNCHRONIZED."/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/IDENTITY-ASSASSIN-D4AF37?style=for-the-badge&labelColor=080808"/>
-  <img src="https://img.shields.io/badge/CLASS-DEVELOPER-D4AF37?style=for-the-badge&labelColor=080808"/>
-  <img src="https://img.shields.io/badge/BROTHERHOOD-STARLESS_STUDIO-D4AF37?style=for-the-badge&labelColor=080808"/>
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=500&lines=Software+Developer;Indie+Game+Developer;Building+Worlds+Through+Code;Exploring+Technology%2C+Creating+Possibilities."/>
+</div>
 
 ---
 
-## I. 🗡️ IDENTITY DATABASE
+## About Me
 
-> *Nothing is true. Everything is permitted.*
+Hi, I'm **Contz**, a software development student and independent game developer behind **Starless Studio**.
 
-| FIELD | DATABASE RECORD |
-| :--- | :--- |
-| Codename | CONTZ |
-| Subject ID | 104 |
-| Organization | STARLESS STUDIO |
-| Occupation | Independent Game Developer |
-| Specialization | Software & Game Development |
-| Primary Platforms | Android & Web |
-| Motto | Exploring Technology, Creating Possibilities. |
+I'm interested in software engineering, game development, and building interactive digital experiences. I enjoy experimenting with different technologies and turning ideas into functional projects.
 
-**ABOUT THE ASSASSIN**
+- 🎮 Interested in game development and interactive storytelling.
+- 💻 Exploring software and web development.
+- 🌌 Building projects under Starless Studio.
+- 🛠️ Learning through experimentation and hands-on development.
 
-An independent developer passionate about programming, game development, and creating digital experiences.
-
-I enjoy experimenting with ideas, building interactive worlds, and turning imagination into reality.
+> Exploring Technology, Creating Possibilities.
 
 ---
 
-## II. ⚔️ MISSION ARCHIVE
+## Featured Projects
 
-*Accessing classified development records...*
+A selection of projects I've been working on.
 
-### GAME DEVELOPMENT
+| Project | Description | Platform |
+|:--|:--|:--|
+| **LIFE PULL** | A mobile game project. | Android |
+| **THE LAST SEMESTER** | A story-driven university visual novel. | PC / Android |
+| **TEN HEARTS** | A university life and relationship simulation visual novel. | PC / Android |
+| **ECLIPSE** | A dark fantasy text RPG. | PC |
+| **IMPERIUM: FALLEN DOMINION** | A tactical RPG set in a dark military fantasy world. | PC |
+| **RELIC & RUIN** | An adventure RPG featuring exploration and combat. | Android |
+| **MAIN ASKAR ONLINE** | An online browser-based game project. | Web |
 
-| PROJECT | CLASSIFICATION |
-| :--- | :--- |
-| LIFE PULL | Android Game |
-| THE LAST SEMESTER | Visual Novel |
-| TEN HEARTS | University Visual Novel |
-| ECLIPSE | Dark Fantasy RPG |
-| IMPERIUM: FALLEN DOMINION | Tactical RPG |
-| RELIC & RUIN | Adventure RPG |
-| MAIN ASKAR ONLINE | Online Web Game |
+### Web Projects
 
-### WEB OPERATIONS
-
-| PROJECT | CLASSIFICATION |
-| :--- | :--- |
-| CONTZ PORTFOLIO | Personal Website |
-| FITNESS TRACKER | Web Application |
-| ANIMUS | Digital Ecosystem |
+| Project | Description |
+|:--|:--|
+| **CONTZ PORTFOLIO** | Personal developer portfolio. |
+| **FITNESS TRACKER** | A personal fitness and progress tracking application. |
+| **ANIMUS** | An Assassin's Creed-inspired digital ecosystem. |
 
 ---
 
-## III. 💻 WEAPON ARSENAL
+## Tech Stack
 
-**PROGRAMMING LANGUAGES**
+**Languages & Web Technologies**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=dark"/>
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java" />
+</div>
 
-**DEVELOPMENT ENVIRONMENT**
+**Tools & Platforms**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=godot,firebase,github,git,vscode&theme=dark"/>
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=godot,firebase,github,git,vscode" />
+</div>
 
 ---
 
-## IV. 🏴 BROTHERHOOD NETWORK
+## GitHub Statistics
 
-<p align="center">
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&hide_border=true&bg_color=080808&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&hide_border=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Contz104&hide_border=true&background=080808&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="70%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Contz104&bg_color=080808&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
   <a href="https://github.com/Contz104">
-    <img src="https://img.shields.io/badge/GITHUB-ASSASSIN_DATABASE-D4AF37?style=for-the-badge&logo=github&logoColor=D4AF37&labelColor=080808"/>
+    <img src="https://img.shields.io/badge/GitHub-080808?style=for-the-badge&logo=github&logoColor=D4AF37"/>
   </a>
   <a href="https://www.linkedin.com/in/dzul-adha-b86700331/">
-    <img src="https://img.shields.io/badge/LINKEDIN-BROTHERHOOD_NETWORK-D4AF37?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=080808"/>
+    <img src="https://img.shields.io/badge/LinkedIn-080808?style=for-the-badge&logo=linkedin&logoColor=D4AF37"/>
   </a>
   <a href="https://contz1004.itch.io/">
-    <img src="https://img.shields.io/badge/ITCH.IO-GAME_ARCHIVE-D4AF37?style=for-the-badge&logo=itch.io&logoColor=D4AF37&labelColor=080808"/>
+    <img src="https://img.shields.io/badge/itch.io-080808?style=for-the-badge&logo=itch.io&logoColor=D4AF37"/>
   </a>
-</p>
+</div>
 
 ---
 
-## V. 📊 ANIMUS SYNCHRONIZATION
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=D4AF37&height=2&section=header" width="60%"/>
 
-*Synchronizing GitHub activity...*
+  <sub>Designed with a touch of the Animus. Built by Contz.</sub>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&hide_border=true&bg_color=080808&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&include_all_commits=true" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&hide_border=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF" width="49%"/>
-</p>
+  <br/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Contz104&hide_border=true&background=080808&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="70%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Contz104&bg_color=080808&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-</p>
-
----
-
-## VI. 📜 THE HIDDEN CODEX
-
-<details>
-<summary><b>🔒 ACCESS RESTRICTED — CLASSIFIED INFORMATION</b></summary>
-
-### THE ORIGIN OF STARLESS STUDIO
-
-Every Assassin has a beginning.
-
-Starless Studio is an independent creative identity built around experimentation, programming, and game development.
-
-Our objective is to create digital worlds, tell memorable stories, and turn ambitious ideas into reality.
-
-### THE THREE PRINCIPLES
-
-**I. INNOVATION**
-
-Explore new technologies and possibilities.
-
-**II. CREATION**
-
-Build something meaningful from imagination.
-
-**III. PERSISTENCE**
-
-Learn from every failure and continue forward.
-
-### CURRENT DIRECTIVE
-
-The journey continues.
-
-New projects. New experiences. New worlds.
-
-</details>
-
----
-
-## VII. 🦅 FINAL SYNCHRONIZATION
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=D4AF37&height=2&section=header" width="80%"/>
-</p>
-
-<p align="center">
-  <b>WE WORK IN THE DARK TO SERVE THE LIGHT.</b>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=17&duration=2500&pause=1000&color=D4AF37&center=true&vCenter=true&width=500&lines=STAY+HIDDEN.;STRIKE+WITH+PURPOSE.;LEAVE+A+LEGACY."/>
-</p>
-
-<p align="center">
-  <b>NOTHING IS TRUE. EVERYTHING IS PERMITTED.</b>
-</p>
-
-<p align="center">
-  <sub>ANIMUS DATABASE // SUBJECT 104 // STARLESS STUDIO</sub>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:493711,100:080808&height=120&section=footer" width="100%"/>
-</p>
+  <sub>© STARLESS STUDIO</sub>
+</div>
