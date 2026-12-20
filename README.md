@@ -59,7 +59,7 @@ Specialization : Software Development, Game Development
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Contz104&bg_color=0a0a0c&color=d4d4d8&line=dc2626&point=ffffff&area=true&hide_border=true" alt="Commit Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Contz104&theme=github_dark" alt="Commit Activity Graph" width="100%" />
 </p>
 
 ---
