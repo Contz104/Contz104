@@ -35,11 +35,14 @@ Specialization : Software Development, Game Development
 
 <!-- PINNED REPO CARDS: Tukar NAMA-REPO-1 & NAMA-REPO-2 ikut nama sebenar repo public kau -->
 <p align="center">
-  <a href="https://github.com/Contz104/NAMA-REPO-1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=NAMA-REPO-1&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Pinned Repo 1" />
+  <a href="https://github.com/Contz104/Main-Askar-Web">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Main-Askar-Web&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Main-Askar-Web" />
   </a>
-  <a href="https://github.com/Contz104/NAMA-REPO-2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=NAMA-REPO-2&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Pinned Repo 2" />
+  <a href="https://github.com/Contz104/portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=portfolio&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="portfolio" />
+  </a>
+  <a href="https://github.com/Contz104/Fitness">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Fitness&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Fitness" />
   </a>
 </p>
 
