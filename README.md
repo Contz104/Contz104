@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <b>Independent Game Developer</b> &nbsp;·&nbsp; <b>Programmer</b> &nbsp;·&nbsp; <b>Founder of Starless Studio</b>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1200&color=DC2626&center=true&vCenter=true&width=600&height=30&lines=%3E+BUILDING+WORLDS+AT+STARLESS+STUDIO;%3E+INDEPENDENT+GAME+DEV+%2F%2F+SOFTWARE+ENGINEERING;%3E+EXPLORING+TECHNOLOGY%2C+CREATING+POSSIBILITIES." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <sub>Exploring technology, creating possibilities.</sub>
+  <b>Independent Game Developer</b> &nbsp;·&nbsp; <b>Programmer</b> &nbsp;·&nbsp; <b>Founder of Starless Studio</b>
 </p>
 
 ---
@@ -33,17 +33,34 @@ Specialization : Software Development, Game Development
 | `04` | **ECLIPSE** | Text RPG | `Development` |
 | `05` | **TEN HEARTS** | Visual Novel | `Development` |
 
+<!-- PINNED REPO CARDS: Tukar NAMA-REPO-1 & NAMA-REPO-2 ikut nama sebenar repo public kau -->
+<p align="center">
+  <a href="https://github.com/Contz104/NAMA-REPO-1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=NAMA-REPO-1&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Pinned Repo 1" />
+  </a>
+  <a href="https://github.com/Contz104/NAMA-REPO-2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=NAMA-REPO-2&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Pinned Repo 2" />
+  </a>
+</p>
+
 ---
 
 ### `// TECH STACK`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=godot,python,java,js,html,css,firebase,github,vscode&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,godot,python,java,js,html,css,firebase,github,vscode&theme=dark" alt="Tech Stack" />
 </p>
 
 <p align="center">
-  <sub>Primary stack includes <b>GDScript</b> for Godot game architecture, web technologies, and cross-platform tools.</sub>
+  <sub>Primary stack includes <b>C++</b>, <b>GDScript</b> for Godot game architecture, web technologies, and cross-platform tools.</sub>
 </p>
+
+---
+
+### `// WAKATIME TELEMETRY`
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 ---
 
@@ -59,7 +76,7 @@ Specialization : Software Development, Game Development
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Contz104&theme=github_dark" alt="Commit Activity Graph" width="100%" />
+  <img src="./github-metrics.svg" alt="Lowlighter Metrics" width="100%" />
 </p>
 
 ---
