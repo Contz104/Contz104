@@ -16,18 +16,9 @@
 
 ### `01 // ASSASSIN PROFILE` &nbsp;<sub>`[ CLASSIFIED DOSSIER ]`</sub>
 
-```yaml
-# ┌──────────────────────────────────────────────────────────────┐
-# │  MEMORY FILE : SUBJECT_104.DAT          STATUS : ACTIVE      │
-# └──────────────────────────────────────────────────────────────┘
-CODENAME        : CONTZ104
-CLASSIFICATION  : INDEPENDENT DEVELOPER
-AFFILIATION     : STARLESS STUDIO
-ROLE            : Student Programmer | Indie Game Developer
-CURRENT_FOCUS   : Software Development & Game Development
-PRIMARY_DOMAINS : Game Dev · Software Dev · Web Dev · Technology
-DIRECTIVE       : "Exploring Technology, Creating Possibilities."
-```
+<p align="center">
+  <img src="./assets/animus-profile.svg" alt="SUBJECT_104.DAT — Contz104 // Starless Studio" width="100%" />
+</p>
 
 <p align="center">
   <img src="./assets/animus-divider.svg" alt="" width="100%" />

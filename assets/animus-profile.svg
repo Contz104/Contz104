@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img" aria-label="Animus Profile — Subject 104 Contz104 Starless Studio">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060608"/>
+      <stop offset="100%" stop-color="#0C0C0F"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#D4AF37" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="emblemGlow" cx="22%" cy="52%" r="28%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Terminal Card Base -->
+  <rect width="960" height="398" rx="8" fill="url(#cardBg)" stroke="#242428" stroke-width="1"/>
+  <rect width="960" height="398" rx="8" fill="url(#emblemGlow)"/>
+  <line x1="1" y1="42" x2="959" y2="42" stroke="#1E1E22" stroke-width="1"/>
+  <line x1="1" y1="1" x2="959" y2="1" stroke="url(#topAccent)" stroke-width="1.5"/>
+
+  <!-- Subtle corner brackets -->
+  <g stroke="#D4AF37" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M 10 385 L 10 388 L 24 388"/>
+    <path d="M 936 388 L 950 388 L 950 385"/>
+  </g>
+
+  <!-- Top Terminal Titlebar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <text x="24" y="26" fill="#D4AF37">$ <tspan fill="#E8E8E8">animusfetch</tspan> <tspan fill="#6E6E77">--subject 104</tspan></text>
+    <text x="934" y="26" text-anchor="end" fill="#6E6E77" font-size="10.5" letter-spacing="1.5">MEMORY FILE: <tspan fill="#E8E8E8">SUBJECT_104.DAT</tspan>  ·  STATUS: <tspan fill="#D4AF37">ACTIVE</tspan></text>
+  </g>
+
+  <!-- Left: Original Starless Studio ASCII Emblem -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">
+    <text x="42" y="74" fill="#F0D77B" xml:space="preserve">                                     </text>
+    <text x="42" y="88" fill="#F0D77B" xml:space="preserve">                  @                  </text>
+    <text x="42" y="102" fill="#F0D77B" xml:space="preserve">                 @@@                 </text>
+    <text x="42" y="116" fill="#F0D77B" xml:space="preserve">                ## ##                </text>
+    <text x="42" y="130" fill="#F0D77B" xml:space="preserve">                #   #                </text>
+    <text x="42" y="144" fill="#D4AF37" xml:space="preserve">               ##   ##               </text>
+    <text x="42" y="158" fill="#D4AF37" xml:space="preserve">              ##     ##              </text>
+    <text x="42" y="172" fill="#D4AF37" xml:space="preserve">             ##       ##             </text>
+    <text x="42" y="186" fill="#D4AF37" xml:space="preserve">             +#   +   #+             </text>
+    <text x="42" y="200" fill="#D4AF37" xml:space="preserve">            ##    *    ##            </text>
+    <text x="42" y="214" fill="#D4AF37" xml:space="preserve">           #+#.++*@*++.#+#           </text>
+    <text x="42" y="228" fill="#D4AF37" xml:space="preserve">         #++#     *     #++#         </text>
+    <text x="42" y="242" fill="#D4AF37" xml:space="preserve">      #+==+#      +      #+==+#      </text>
+    <text x="42" y="256" fill="#B5922B" xml:space="preserve">    #+===++#             #++===+#    </text>
+    <text x="42" y="270" fill="#B5922B" xml:space="preserve">    #+=+++#               #+++=+#    </text>
+    <text x="42" y="284" fill="#B5922B" xml:space="preserve">   ##+   ++               ++   +##   </text>
+    <text x="42" y="298" fill="#B5922B" xml:space="preserve">     +###+::             ::+###+     </text>
+    <text x="42" y="312" fill="#8C6D1F" xml:space="preserve">        +####+++++*+++++####+        </text>
+    <text x="42" y="326" fill="#8C6D1F" xml:space="preserve">           +++###+@+###+++           </text>
+    <text x="42" y="340" fill="#8C6D1F" xml:space="preserve">                  +                  </text>
+    <text x="42" y="354" fill="#8C6D1F" xml:space="preserve">                                     </text>
+  </g>
+  <text x="191" y="378" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="3" fill="#6E6E77">STARLESS STUDIO CREST</text>
+
+  <!-- Vertical Separator -->
+  <line x1="382" y1="62" x2="382" y2="368" stroke="#1E1E22" stroke-width="1"/>
+
+  <!-- Right: Neofetch-style Subject Dossier -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <text x="412" y="84" font-size="14" font-weight="700" fill="#D4AF37">contz104<tspan fill="#6E6E77">@</tspan><tspan fill="#E8E8E8">starless-studio</tspan></text>
+    <text x="412" y="102" fill="#3A3422">──────────────────────────────────────────────</text>
+
+    <text x="412" y="130" fill="#D4AF37">Codename        <tspan fill="#6E6E77">:</tspan>  <tspan fill="#E8E8E8" font-weight="600">CONTZ104</tspan></text>
+    <text x="412" y="156" fill="#D4AF37">Classification  <tspan fill="#6E6E77">:</tspan>  <tspan fill="#E8E8E8">INDEPENDENT DEVELOPER</tspan></text>
+    <text x="412" y="182" fill="#D4AF37">Affiliation     <tspan fill="#6E6E77">:</tspan>  <tspan fill="#E8E8E8">STARLESS STUDIO</tspan></text>
+    <text x="412" y="208" fill="#D4AF37">Role            <tspan fill="#6E6E77">:</tspan>  <tspan fill="#E8E8E8">Student Programmer | Indie Game Dev</tspan></text>
+    <text x="412" y="234" fill="#D4AF37">Current Focus   <tspan fill="#6E6E77">:</tspan>  <tspan fill="#E8E8E8">Software &amp; Game Development</tspan></text>
+    <text x="412" y="260" fill="#D4AF37">Primary Domains <tspan fill="#6E6E77">:</tspan>  <tspan fill="#E8E8E8">Game · Software · Web · Technology</tspan></text>
+    <text x="412" y="286" fill="#D4AF37">Directive       <tspan fill="#6E6E77">:</tspan>  <tspan fill="#F0D77B" font-style="italic">"Exploring Technology,</tspan></text>
+    <text x="412" y="304" fill="#F0D77B" font-style="italic">                    Creating Possibilities."</text>
+
+    <text x="412" y="328" fill="#3A3422">──────────────────────────────────────────────</text>
+
+    <!-- Neofetch Animus Palette Swatches -->
+    <g transform="translate(412, 344)">
+      <rect x="0"   y="0" width="24" height="14" rx="2" fill="#171717" stroke="#2A2A2E" stroke-width="0.6"/>
+      <rect x="30"  y="0" width="24" height="14" rx="2" fill="#3A3422"/>
+      <rect x="60"  y="0" width="24" height="14" rx="2" fill="#9E2A2B"/>
+      <rect x="90"  y="0" width="24" height="14" rx="2" fill="#8C6D1F"/>
+      <rect x="120" y="0" width="24" height="14" rx="2" fill="#B5922B"/>
+      <rect x="150" y="0" width="24" height="14" rx="2" fill="#D4AF37"/>
+      <rect x="180" y="0" width="24" height="14" rx="2" fill="#F0D77B"/>
+      <rect x="210" y="0" width="24" height="14" rx="2" fill="#E8E8E8"/>
+    </g>
+  </g>
+</svg>
