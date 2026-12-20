@@ -1,94 +1,128 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0C,50:5C1010,100:0A0A0C&height=200&section=header&text=CONTZ104&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=STARLESS%20STUDIO%20-%20SOFTWARE%20AND%20GAME%20DEVELOPMENT&descSize=13&descAlignY=62" alt="Contz104 Header" width="100%" />
-</p>
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<!-- ANIMUS // SUBJECT 104 // CONTZ104 — STARLESS STUDIO                     -->
+<!-- ════════════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1200&color=DC2626&center=true&vCenter=true&width=600&height=30&lines=%3E+BUILDING+WORLDS+AT+STARLESS+STUDIO;%3E+INDEPENDENT+GAME+DEV+%2F%2F+SOFTWARE+ENGINEERING;%3E+EXPLORING+TECHNOLOGY%2C+CREATING+POSSIBILITIES." alt="Typing SVG" />
+  <img src="./assets/animus-header.svg" alt="ANIMUS DATABASE INITIALIZED — Subject 104 (Contz104)" width="100%" />
 </p>
 
-<p align="center">
-  <b>Independent Game Developer</b> &nbsp;·&nbsp; <b>Programmer</b> &nbsp;·&nbsp; <b>Founder of Starless Studio</b>
-</p>
-
----
-
-### `// PROFILE`
-
-```yaml
-Developer      : Contz (@Contz104)
-Studio         : Starless Studio
-Role           : Independent Game Developer & Founder
-Specialization : Software Development, Game Development
+```text
+> BOOTING ANIMUS KERNEL .............. [ OK ]
+> LOCATING GENETIC MEMORY ............ [ SUBJECT 104 ]
+> VERIFYING CLEARANCE ................ [ CONTZ104 // INDEPENDENT ]
+> LOADING AFFILIATION ................ [ STARLESS STUDIO ]
+> ANIMUS DATABASE INITIALIZED ........ [ SYNCHRONIZATION: ONLINE ]
 ```
 
----
+<p align="center">
+  <sub><code>SECTOR 01</code> · Game Development &nbsp;|&nbsp; <code>SECTOR 02</code> · Software Development &nbsp;|&nbsp; <code>SECTOR 03</code> · Web Development &nbsp;|&nbsp; <code>SECTOR 04</code> · Technology</sub>
+</p>
 
-### `// PROJECTS`
+<p align="center">
+  <img src="./assets/animus-divider.svg" alt="" width="100%" />
+</p>
 
-| Seq | Project | Type | Status |
+### `01 // ASSASSIN PROFILE` &nbsp;<sub>`[ CLASSIFIED DOSSIER ]`</sub>
+
+```yaml
+# ┌──────────────────────────────────────────────────────────────┐
+# │  MEMORY FILE : SUBJECT_104.DAT          STATUS : ACTIVE      │
+# └──────────────────────────────────────────────────────────────┘
+CODENAME        : CONTZ104
+CLASSIFICATION  : INDEPENDENT DEVELOPER
+AFFILIATION     : STARLESS STUDIO
+ROLE            : Student Programmer | Indie Game Developer
+CURRENT_FOCUS   : Software Development & Game Development
+PRIMARY_DOMAINS : Game Dev · Software Dev · Web Dev · Technology
+DIRECTIVE       : "Exploring Technology, Creating Possibilities."
+```
+
+<p align="center">
+  <img src="./assets/animus-divider.svg" alt="" width="100%" />
+</p>
+
+### `02 // SKILL DNA DATABASE` &nbsp;<sub>`[ GENETIC SEQUENCE ]`</sub>
+
+| Sector | Classification | Indexed Technologies |
+| :--- | :--- | :--- |
+| `DNA-A` | **Core & Systems** | ![C++](https://img.shields.io/badge/C%2B%2B-0D0D10?style=flat-square&logo=cplusplus&logoColor=D4AF37) ![C](https://img.shields.io/badge/C-0D0D10?style=flat-square&logo=c&logoColor=D4AF37) ![C#](https://img.shields.io/badge/C%23-0D0D10?style=flat-square&logo=sharp&logoColor=D4AF37) ![Java](https://img.shields.io/badge/Java-0D0D10?style=flat-square&logo=openjdk&logoColor=D4AF37) ![Python](https://img.shields.io/badge/Python-0D0D10?style=flat-square&logo=python&logoColor=D4AF37) |
+| `DNA-B` | **Web Interface** | ![JavaScript](https://img.shields.io/badge/JavaScript-0D0D10?style=flat-square&logo=javascript&logoColor=D4AF37) ![HTML5](https://img.shields.io/badge/HTML5-0D0D10?style=flat-square&logo=html5&logoColor=D4AF37) ![CSS3](https://img.shields.io/badge/CSS3-0D0D10?style=flat-square&logo=css3&logoColor=D4AF37) |
+| `DNA-C` | **Game Engine Script** | ![GDScript](https://img.shields.io/badge/GDScript-0D0D10?style=flat-square&logo=godotengine&logoColor=D4AF37) |
+| `DNA-D` | **Version Archive** | ![Git](https://img.shields.io/badge/Git-0D0D10?style=flat-square&logo=git&logoColor=D4AF37) ![GitHub](https://img.shields.io/badge/GitHub-0D0D10?style=flat-square&logo=github&logoColor=E8E8E8) |
+
+<p align="center">
+  <img src="./assets/animus-divider.svg" alt="" width="100%" />
+</p>
+
+### `03 // ACTIVE MEMORY ARCHIVE` &nbsp;<sub>`[ REGISTERED SEQUENCES ]`</sub>
+
+| Seq | Memory File | Repository / Access | Archive Status |
 | :--- | :--- | :--- | :--- |
-| `01` | **LIFE PULL** | Android Game | `Active` |
-| `02` | **MAIN ASKAR ONLINE** | Web Game | `Active` |
-| `03` | **THE LAST SEMESTER** | Visual Novel | `Active` |
-| `04` | **ECLIPSE** | Text RPG | `Development` |
-| `05` | **TEN HEARTS** | Visual Novel | `Development` |
+| `01` | **LifePull** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
+| `02` | **MAIN ASKAR ONLINE** | [Repository](https://github.com/Contz104/Main-Askar-Web) · [Live Build](https://contz104.github.io/Main-Askar-Web/) | `SYNCHRONIZED` |
+| `03` | **The Last Semester** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
+| `04` | **ECLIPSE** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
+| `05` | **Imperium: Fallen Dominion** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
+| `06` | **Relic & Ruin** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
 
-<!-- PINNED REPO CARDS -->
+<sub>`PUBLIC NODES` — Verified accessible repositories indexed from `github.com/Contz104`:</sub>
+
 <p align="center">
   <a href="https://github.com/Contz104/Main-Askar-Web">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Main-Askar-Web&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Main-Askar-Web" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Main-Askar-Web&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="Main-Askar-Web Repository" />
   </a>
   <a href="https://github.com/Contz104/portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=portfolio&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="portfolio" />
-  </a>
-  <a href="https://github.com/Contz104/Fitness">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Fitness&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Fitness" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=portfolio&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="Portfolio Repository" />
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/animus-divider.svg" alt="" width="100%" />
+</p>
 
-### `// TECH STACK`
+### `04 // CONTRIBUTION SYNCHRONIZATION` &nbsp;<sub>`[ LIVE TELEMETRY ]`</sub>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,godot,python,java,js,html,css,firebase,github,vscode&theme=dark" alt="Tech Stack" />
+  <img src="./github-metrics.svg" alt="Contributions Calendar" width="90%" />
 </p>
 
 <p align="center">
-  <sub>Primary stack includes <b>C++</b>, <b>GDScript</b> for Godot game architecture, web technologies, and cross-platform tools.</sub>
-</p>
-
----
-
-### `// WAKATIME TELEMETRY`
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
----
-
-### `// SYNCHRONIZATION`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&bg_color=0A0A0C&title_color=DC2626&text_color=E6EDF3&border_color=2A1215" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417&hide_border=false" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&bg_color=070709&title_color=D4AF37&text_color=E8E8E8&border_color=2A2417&hide_border=false" height="165" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Contz104&background=0A0A0C&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&border=2A1215" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Contz104&background=070709&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E8E8E8&currStreakNum=E8E8E8&sideNums=E8E8E8&dates=8C8C94&border=2A2417" alt="GitHub Streak Statistics" />
 </p>
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="Lowlighter Metrics" width="100%" />
+  <img src="./assets/animus-divider.svg" alt="" width="100%" />
 </p>
 
----
+### `05 // BROTHERHOOD NETWORK` &nbsp;<sub>`[ EXTERNAL UPLINKS ]`</sub>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0C,50:5C1010,100:0A0A0C&height=95&section=footer" alt="Footer" width="100%" />
+  <a href="https://github.com/Contz104">
+    <img src="https://img.shields.io/badge/GITHUB-CONTZ104-0D0D10?style=for-the-badge&logo=github&logoColor=D4AF37&labelColor=171717" alt="GitHub Profile" />
+  </a>
+  &nbsp;
+  <a href="https://contz104.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-STARLESS%20STUDIO-0D0D10?style=for-the-badge&logo=googlechrome&logoColor=D4AF37&labelColor=171717" alt="Portfolio Website" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/dzul-adha-b86700331">
+    <img src="https://img.shields.io/badge/LINKEDIN-DZUL%20ADHA-0D0D10?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=171717" alt="LinkedIn Profile" />
+  </a>
+  &nbsp;
+  <a href="https://contz1004.itch.io">
+    <img src="https://img.shields.io/badge/ITCH.IO-CONTZ1004-0D0D10?style=for-the-badge&logo=itchdotio&logoColor=D4AF37&labelColor=171717" alt="itch.io Profile" />
+  </a>
 </p>
 
 <p align="center">
-  <sub><i>"Nothing is true. Everything is permitted."</i></sub><br/>
-  <sub>© CONTZ104 · STARLESS STUDIO</sub>
+  <sub><code>[ NOTICE ]</code> Unlinked memory files are reserved for upcoming public synchronization.</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/animus-footer.svg" alt="Nothing is true. Everything is permitted. — Contz104 · Starless Studio" width="100%" />
 </p>

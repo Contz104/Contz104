@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Animus Database Initialized - Subject 104 Contz104">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050506"/>
+      <stop offset="50%" stop-color="#0C0C0E"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8C6D1F"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#F0D77B"/>
+    </linearGradient>
+    <linearGradient id="goldFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E1E22" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.025"/>
+    </pattern>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="310" fill="url(#bg)"/>
+  <rect width="1200" height="310" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="310" fill="url(#coreGlow)"/>
+  <rect width="1200" height="310" fill="url(#scanlines)"/>
+
+  <!-- Subtle outer frame -->
+  <rect x="14" y="14" width="1172" height="282" fill="none" stroke="#242428" stroke-width="1"/>
+  <rect x="20" y="20" width="1160" height="270" fill="none" stroke="#17171A" stroke-width="1"/>
+
+  <!-- Corner Brackets (Gold) -->
+  <g stroke="#D4AF37" stroke-width="2" fill="none">
+    <path d="M 14 48 L 14 14 L 48 14"/>
+    <path d="M 1152 14 L 1186 14 L 1186 48"/>
+    <path d="M 14 262 L 14 296 L 48 296"/>
+    <path d="M 1152 296 L 1186 296 L 1186 262"/>
+  </g>
+
+  <!-- Subtle DNA Double Helix Accent (Left & Right) -->
+  <g stroke="#D4AF37" stroke-opacity="0.18" stroke-width="1.2" fill="none">
+    <path d="M 70 40 C 100 80, 40 120, 70 160 C 100 200, 40 240, 70 270"/>
+    <path d="M 40 40 C 10 80, 100 120, 70 160 C 40 200, 100 240, 70 270" opacity="0.55"/>
+    <line x1="56" y1="75" x2="80" y2="75"/>
+    <line x1="48" y1="115" x2="84" y2="115"/>
+    <line x1="56" y1="195" x2="80" y2="195"/>
+    <line x1="48" y1="235" x2="84" y2="235"/>
+
+    <path d="M 1130 40 C 1100 80, 1160 120, 1130 160 C 1100 200, 1160 240, 1130 270"/>
+    <path d="M 1160 40 C 1190 80, 1100 120, 1130 160 C 1160 200, 1100 240, 1130 270" opacity="0.55"/>
+    <line x1="1120" y1="75" x2="1144" y2="75"/>
+    <line x1="1116" y1="115" x2="1152" y2="115"/>
+    <line x1="1120" y1="195" x2="1144" y2="195"/>
+    <line x1="1116" y1="235" x2="1152" y2="235"/>
+  </g>
+
+  <!-- Top Telemetry Bar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2">
+    <text x="46" y="42" fill="#8C8C94">ANIMUS // <tspan fill="#D4AF37">MEMORY TERMINAL</tspan></text>
+    <rect x="478" y="29" width="244" height="19" fill="#171717" stroke="#2D2614" stroke-width="1"/>
+    <circle cx="493" cy="38.5" r="3" fill="#D4AF37"/>
+    <text x="505" y="42.5" fill="#E8E8E8" font-size="10" letter-spacing="2">SYNCHRONIZATION: ACTIVE</text>
+    <text x="1154" y="42" fill="#9E2A2B" text-anchor="end">CLEARANCE // <tspan fill="#E8E8E8">SUBJECT 104</tspan></text>
+  </g>
+
+  <!-- Thin Top Divider -->
+  <line x1="46" y1="56" x2="1154" y2="56" stroke="#222226" stroke-width="1"/>
+  <line x1="360" y1="56" x2="840" y2="56" stroke="url(#goldFade)" stroke-width="1.5"/>
+
+  <!-- Central Geometric Brotherhood-Inspired Chevron Insignia -->
+  <g transform="translate(600, 108)">
+    <!-- Outer Diamond Frame -->
+    <polygon points="0,-36 36,0 0,36 -36,0" fill="none" stroke="#2A2417" stroke-width="1"/>
+    <polygon points="0,-29 29,0 0,29 -29,0" fill="#0B0B0D" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1"/>
+    <!-- Sharp Chevron Blade Emblem -->
+    <path d="M 0 -22 L 19 14 L 11 14 L 0 -8 L -11 14 L -19 14 Z" fill="url(#goldGrad)"/>
+    <path d="M 0 2 L 8 18 L 0 13 L -8 18 Z" fill="#E8E8E8" opacity="0.9"/>
+    <!-- Side Reticle Ticks -->
+    <line x1="-68" y1="0" x2="-44" y2="0" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1"/>
+    <line x1="44" y1="0" x2="68" y2="0" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="-72" cy="0" r="2" fill="#D4AF37"/>
+    <circle cx="72" cy="0" r="2" fill="#D4AF37"/>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="192" text-anchor="middle" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="14" fill="#E8E8E8">CONTZ<tspan fill="#D4AF37">104</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="600" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="5" fill="#D4AF37">ANIMUS DATABASE INITIALIZED</text>
+
+  <!-- Identity Line -->
+  <text x="600" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2.2" fill="#A0A0A8">INDEPENDENT DEVELOPER  ·  STUDENT PROGRAMMER  ·  STARLESS STUDIO</text>
+
+  <!-- Bottom Divider & Loading Bar -->
+  <line x1="46" y1="264" x2="1154" y2="264" stroke="#222226" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="2">
+    <text x="46" y="282" fill="#707078">NODE: <tspan fill="#D4AF37">MY-KL</tspan> // ARCHIVE LOCKED</text>
+    <!-- Sync progress blocks -->
+    <g transform="translate(500, 273)">
+      <rect x="0" y="0" width="12" height="8" fill="#D4AF37"/>
+      <rect x="16" y="0" width="12" height="8" fill="#D4AF37"/>
+      <rect x="32" y="0" width="12" height="8" fill="#D4AF37"/>
+      <rect x="48" y="0" width="12" height="8" fill="#D4AF37"/>
+      <rect x="64" y="0" width="12" height="8" fill="#D4AF37"/>
+      <rect x="80" y="0" width="12" height="8" fill="#D4AF37"/>
+      <rect x="96" y="0" width="12" height="8" fill="#D4AF37"/>
+      <rect x="112" y="0" width="12" height="8" fill="#D4AF37" opacity="0.65"/>
+      <rect x="128" y="0" width="12" height="8" fill="#2A2A2E"/>
+      <rect x="144" y="0" width="12" height="8" fill="#2A2A2E"/>
+      <text x="168" y="8" fill="#E8E8E8" font-size="9.5" letter-spacing="1.5">SYNC // OK</text>
+    </g>
+    <text x="1154" y="282" fill="#707078" text-anchor="end">REF: <tspan fill="#E8E8E8">DNA-SEQ-104</tspan></text>
+  </g>
+</svg>
