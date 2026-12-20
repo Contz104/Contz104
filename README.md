@@ -2,10 +2,6 @@
 <!-- ANIMUS // SUBJECT 104 // CONTZ104 — STARLESS STUDIO                     -->
 <!-- ════════════════════════════════════════════════════════════════════════ -->
 
-<p align="center">
-  <img src="./assets/animus-header.svg" alt="ANIMUS DATABASE INITIALIZED — Subject 104 (Contz104)" width="100%" />
-</p>
-
 ```text
 > BOOTING ANIMUS KERNEL .............. [ OK ]
 > LOCATING GENETIC MEMORY ............ [ SUBJECT 104 ]
