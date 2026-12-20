@@ -46,18 +46,27 @@ A selection of projects I've been working on.
 
 ---
 
+## Contribution Activity
+
+<div align="center">
+  <img src="./assets/animus-the-hidden-path.svg" width="100%" alt="ANIMUS: The Hidden Path"/>
+  <p><sub>CONTRIBUTION SNAKE // HIDDEN BLADE // ASSASSIN INSIGNIA</sub></p>
+</div>
+
+---
+
 ## Tech Stack
 
 **Languages & Web Technologies**
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp&theme=dark"/>
 </div>
 
 **Tools & Platforms**
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=godot,firebase,github,git,vscode" />
+  <img src="https://skillicons.dev/icons?i=godot,firebase,github,git,vscode&theme=dark"/>
 </div>
 
 ---
@@ -65,16 +74,16 @@ A selection of projects I've been working on.
 ## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&hide_border=true&bg_color=080808&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&hide_border=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Contz104&show_icons=true&hide_border=true&bg_color=080808&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&include_all_commits=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Contz104&layout=compact&hide_border=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Contz104&hide_border=true&background=080808&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=Contz104&hide_border=true&background=080808&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="70%"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Contz104&bg_color=080808&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Contz104&bg_color=080808&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 </div>
 
 ---
