@@ -33,7 +33,7 @@ Specialization : Software Development, Game Development
 | `04` | **ECLIPSE** | Text RPG | `Development` |
 | `05` | **TEN HEARTS** | Visual Novel | `Development` |
 
-<!-- PINNED REPO CARDS: Tukar NAMA-REPO-1 & NAMA-REPO-2 ikut nama sebenar repo public kau -->
+<!-- PINNED REPO CARDS -->
 <p align="center">
   <a href="https://github.com/Contz104/Main-Askar-Web">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Main-Askar-Web&bg_color=0A0A0C&title_color=DC2626&icon_color=DC2626&text_color=E6EDF3&border_color=2A1215" alt="Main-Askar-Web" />
