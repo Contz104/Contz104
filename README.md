@@ -58,15 +58,27 @@ DIRECTIVE       : "Exploring Technology, Creating Possibilities."
 
 | Seq | Memory File | Repository / Access | Archive Status |
 | :--- | :--- | :--- | :--- |
-| `01` | **LifePull** | [itch.io](https://contz1004.itch.io/lifepull) | `SYNCHRONIZED` |
+| `01` | **LifePull** | [Repository](https://github.com/Contz104/Lifepull) · [itch.io](https://contz1004.itch.io/lifepull) | `SYNCHRONIZED` |
 | `02` | **MAIN ASKAR ONLINE** | [Repository](https://github.com/Contz104/Main-Askar-Web) · [Live Build](https://contz104.github.io/Main-Askar-Web/) | `SYNCHRONIZED` |
-| `03` | **The Last Semester** | [itch.io](https://contz1004.itch.io/the-last-semester) | `SYNCHRONIZED` |
-| `04` | **ECLIPSE** | [itch.io](https://contz1004.itch.io/eclipse) | `SYNCHRONIZED` |
+| `03` | **The Last Semester** | [Repository](https://github.com/Contz104/the-last-semester) · [itch.io](https://contz1004.itch.io/the-last-semester) | `SYNCHRONIZED` |
+| `04` | **ECLIPSE** | [Repository](https://github.com/Contz104/eclipse) · [itch.io](https://contz1004.itch.io/eclipse) | `SYNCHRONIZED` |
 | `05` | **Imperium: Fallen Dominion** | *In Development* | `IN DEVELOPMENT` |
 | `06` | **Relic & Ruin** | *In Development* | `IN DEVELOPMENT` |
 | `07` | **Fitness** | [Repository](https://github.com/Contz104/Fitness) | `SYNCHRONIZED` |
 
 <sub>`PUBLIC NODES` — Verified accessible repositories indexed from `github.com/Contz104`:</sub>
+
+<p align="center">
+  <a href="https://github.com/Contz104/Lifepull">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Lifepull&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="Lifepull Repository" />
+  </a>
+  <a href="https://github.com/Contz104/eclipse">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=eclipse&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="eclipse Repository" />
+  </a>
+  <a href="https://github.com/Contz104/the-last-semester">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=the-last-semester&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="the-last-semester Repository" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Contz104/Main-Askar-Web">
