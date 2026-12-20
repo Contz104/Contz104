@@ -58,12 +58,12 @@ DIRECTIVE       : "Exploring Technology, Creating Possibilities."
 
 | Seq | Memory File | Repository / Access | Archive Status |
 | :--- | :--- | :--- | :--- |
-| `01` | **LifePull** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
+| `01` | **LifePull** | [itch.io](https://contz1004.itch.io/lifepull) | `SYNCHRONIZED` |
 | `02` | **MAIN ASKAR ONLINE** | [Repository](https://github.com/Contz104/Main-Askar-Web) · [Live Build](https://contz104.github.io/Main-Askar-Web/) | `SYNCHRONIZED` |
-| `03` | **The Last Semester** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
-| `04` | **ECLIPSE** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
-| `05` | **Imperium: Fallen Dominion** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
-| `06` | **Relic & Ruin** | `<!-- TODO: add repository URL -->` *Pending Link* | `CLASSIFIED` |
+| `03` | **The Last Semester** | [itch.io](https://contz1004.itch.io/the-last-semester) | `SYNCHRONIZED` |
+| `04` | **ECLIPSE** | [itch.io](https://contz1004.itch.io/eclipse) | `SYNCHRONIZED` |
+| `05` | **Imperium: Fallen Dominion** | *In Development* | `IN DEVELOPMENT` |
+| `06` | **Relic & Ruin** | *In Development* | `IN DEVELOPMENT` |
 
 <sub>`PUBLIC NODES` — Verified accessible repositories indexed from `github.com/Contz104`:</sub>
 
@@ -120,7 +120,7 @@ DIRECTIVE       : "Exploring Technology, Creating Possibilities."
 </p>
 
 <p align="center">
-  <sub><code>[ NOTICE ]</code> Unlinked memory files are reserved for upcoming public synchronization.</sub>
+  <sub><code>[ NOTICE ]</code> Memory sequences marked <code>IN DEVELOPMENT</code> are awaiting public synchronization.</sub>
 </p>
 
 <p align="center">
