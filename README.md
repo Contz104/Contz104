@@ -16,9 +16,28 @@
 
 ### `01 // ASSASSIN PROFILE` &nbsp;<sub>`[ CLASSIFIED DOSSIER ]`</sub>
 
-<p align="center">
-  <img src="./assets/animus-profile.svg" alt="SUBJECT_104.DAT — Contz104 // Starless Studio" width="100%" />
-</p>
+```text
+$ animusfetch --subject 104
+
+             :+=====%%=+:              contz104@starless-studio
+          +%%%%=++%##%=+:              ───────────────────────────────────────────────
+       :%#%=+:::%%=:         :         Codename        : CONTZ104
+      =#=:++::+#=           =@#:       Classification  : INDEPENDENT DEVELOPER
+     #%::+=::+#:             =:        Affiliation     : STARLESS STUDIO
+    #%:::+=+:#+                        Role            : Student Programmer | Indie Game Dev
+   =#::::==:=#                         Current Focus   : Software & Game Development
+   #+::+==+:=#                         Primary Domains : Game · Software · Web · Technology
+  :#::===:::+#                         Directive       : "Exploring Technology,
+  :#:=%%+::::%%                                           Creating Possibilities."
+   #++%%%+::::#=
+   =#:==%%%==+:%%+               +%    Memory File     : SUBJECT_104.DAT
+    %%:++===%%%===%+:         ++%#:    Status          : ACTIVE // SYNCHRONIZED
+     %%:::+++++=%+:+==========+=%:     ───────────────────────────────────────────────
+      =%=:::+++++%=::::++++::+==       ■ ■ ■ ■ ■ ■ ■ ■   STARLESS STUDIO // SUBJECT 104
+        =%=+:::+:++=++++::++==:
+          +====++++++++====+:
+             ::++====+++:
+```
 
 <p align="center">
   <img src="./assets/animus-divider.svg" alt="" width="100%" />
