@@ -67,7 +67,7 @@ $ animusfetch --subject 104
 | `05` | **Imperium: Fallen Dominion** | *In Development* | `IN DEVELOPMENT` |
 | `06` | **Relic & Ruin** | *In Development* | `IN DEVELOPMENT` |
 | `07` | **Fitness** | [Repository](https://github.com/Contz104/Fitness) | `SYNCHRONIZED` |
-| `08` | **PROJECT ECHO** | [Repository](https://github.com/Contz104/project-echo) · [Live Build](https://contz104.github.io/project-echo/) | `SYNCHRONIZED` |
+| `08` | **PROJECT ECHO** | [Repository](https://github.com/Contz104/project-echo) · [Live Build](https://contz104.github.io/project-echo/) | `IN DEVELOPMENT` |
 
 <sub>`PUBLIC NODES` — Verified accessible repositories indexed from `github.com/Contz104`:</sub>
 
