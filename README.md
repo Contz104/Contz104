@@ -67,6 +67,7 @@ $ animusfetch --subject 104
 | `05` | **Imperium: Fallen Dominion** | *In Development* | `IN DEVELOPMENT` |
 | `06` | **Relic & Ruin** | *In Development* | `IN DEVELOPMENT` |
 | `07` | **Fitness** | [Repository](https://github.com/Contz104/Fitness) | `SYNCHRONIZED` |
+| `08` | **PROJECT ECHO** | [Repository](https://github.com/Contz104/project-echo) · [Live Build](https://contz104.github.io/project-echo/) | `SYNCHRONIZED` |
 
 <sub>`PUBLIC NODES` — Verified accessible repositories indexed from `github.com/Contz104`:</sub>
 
@@ -91,6 +92,12 @@ $ animusfetch --subject 104
   </a>
   <a href="https://github.com/Contz104/Fitness">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=Fitness&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="Fitness Repository" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Contz104/project-echo">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=project-echo&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="PROJECT ECHO Repository" />
   </a>
 </p>
 
