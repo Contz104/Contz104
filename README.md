@@ -68,6 +68,7 @@ $ animusfetch --subject 104
 | `06` | **Relic & Ruin** | *In Development* | `IN DEVELOPMENT` |
 | `07` | **Fitness** | [Repository](https://github.com/Contz104/Fitness) | `SYNCHRONIZED` |
 | `08` | **PROJECT ECHO** | [Repository](https://github.com/Contz104/project-echo) · [Live Build](https://contz104.github.io/project-echo/) | `IN DEVELOPMENT` |
+| `09` | **CHRONOVA** | [Repository](https://github.com/Contz104/chronova) · [Live Build](https://contz104.github.io/chronova/) | `SYNCHRONIZED` |
 
 <sub>`PUBLIC NODES` — Verified accessible repositories indexed from `github.com/Contz104`:</sub>
 
@@ -98,6 +99,9 @@ $ animusfetch --subject 104
 <p align="center">
   <a href="https://github.com/Contz104/project-echo">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=project-echo&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="PROJECT ECHO Repository" />
+  </a>
+  <a href="https://github.com/Contz104/chronova">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=chronova&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="CHRONOVA Repository" />
   </a>
 </p>
 
