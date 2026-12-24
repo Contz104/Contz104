@@ -69,6 +69,7 @@ $ animusfetch --subject 104
 | `07` | **Fitness** | [Repository](https://github.com/Contz104/Fitness) | `SYNCHRONIZED` |
 | `08` | **PROJECT ECHO** | [Repository](https://github.com/Contz104/project-echo) · [Live Build](https://contz104.github.io/project-echo/) | `IN DEVELOPMENT` |
 | `09` | **CHRONOVA** | [Repository](https://github.com/Contz104/chronova) · [Live Build](https://contz104.github.io/chronova/) | `SYNCHRONIZED` |
+| `10` | **DEBUG DUNGEON** | [Repository](https://github.com/Contz104/debug-dungeon) · [Live Build](https://contz104.github.io/debug-dungeon/) | `IN DEVELOPMENT` |
 
 <sub>`PUBLIC NODES` — Verified accessible repositories indexed from `github.com/Contz104`:</sub>
 
@@ -102,6 +103,9 @@ $ animusfetch --subject 104
   </a>
   <a href="https://github.com/Contz104/chronova">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=chronova&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="CHRONOVA Repository" />
+  </a>
+  <a href="https://github.com/Contz104/debug-dungeon">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Contz104&repo=debug-dungeon&bg_color=070709&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2A2417" alt="DEBUG DUNGEON Repository" />
   </a>
 </p>
 
